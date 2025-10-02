@@ -1,0 +1,25 @@
+h1, h2, p {
+  font-size: 1.3rem;
+}
+
+.menu-link {
+  font-size: 1.3rem;
+  font-weight: bold;
+  transition: 0.3s;
+  padding: 10px;
+}
+
+.menu-link:hover {
+  color: #ffffff;
+  background: #3880ff;
+  border-radius: 5px;
+}
+
+ion-card {
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+ion-input {
+  margin-bottom: 10px;
+}
